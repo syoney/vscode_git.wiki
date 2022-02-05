@@ -1,5 +1,5 @@
 Welcome to the vscode_git wiki!
-テスト
+# テスト
 
 * テスト
 * テスト
@@ -8,3 +8,4 @@ Welcome to the vscode_git wiki!
 
 ***
 `int test;`
+
